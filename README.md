@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on web applications using Django and React<br>🌱 I’m currently learning Advanced React patterns and the Next.js framework<br>🎓 Education: Bialystok University of Technology (6th Semester)<br>⚡ Fun fact: I switched from selling physical architecture to building software architecture.
+🔭 I’m currently working on web applications using Django, React and Next.js<br>🌱 I’m currently learning Advanced React patterns and the Next.js framework<br>🎓 Education: Bialystok University of Technology (7th Semester)
 
 
 ## 🌐 Socials:
